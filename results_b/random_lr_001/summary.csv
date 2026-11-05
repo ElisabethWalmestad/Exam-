@@ -1,0 +1,4 @@
+model,initialization,seed,best_epoch,train_accuracy,val_accuracy,val_loss,train_val_gap_pp,training_seconds,checkpoint,learning_rate
+AlexNet,Random,42,21,1.6304347826086956,2.717391304347826,3.6108134311178457,-1.0869565217391306,267.3423139000006,results_b\full\random_lr_001_20261104_184513\AlexNet_Random_seed42.pth,0.001
+ResNet18,Random,42,23,100.0,36.82065217391305,2.7380271476248037,63.17934782608695,300.6980564000005,results_b\full\random_lr_001_20261104_184513\ResNet18_Random_seed42.pth,0.001
+EfficientNet-B0,Random,42,8,21.22961956521739,15.76086956521739,3.0044440601183022,5.46875,353.29902479999873,results_b\full\random_lr_001_20261104_184513\EfficientNet-B0_Random_seed42.pth,0.001
