@@ -1,0 +1,2 @@
+dataset,split_seed,epochs,max_batches,batch_size,learning_rate,seeds,quick_test,optimizer,weight_decay
+timm/oxford-iiit-pet,42,10,,32,0.0001,[42],False,Adam,0.0
