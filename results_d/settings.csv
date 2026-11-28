@@ -1,0 +1,22 @@
+setting,value
+dataset,timm/oxford-iiit-pet
+seed,42
+optimizer,AdamW
+loss_function,CrossEntropyLoss
+pretrained,True
+train_validation_split,80/20 stratified
+image_size,224x224
+normalization,ImageNet
+augmentation,None
+lr_search,"loguniform(1e-5, 1e-3)"
+weight_decay_search,"loguniform(1e-5, 5e-2)"
+batch_size_search,"[16, 32, 64]"
+max_epochs,25
+num_samples_per_model,12
+scheduler,ASHA
+asha_grace_period,3
+asha_reduction_factor,2
+quick_test,False
+selection_metric,val_loss
+selection_mode,min
+selection_scope,all
