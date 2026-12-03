@@ -1,5 +1,7 @@
 # Gjennomgang av rapporten: les dette først
 
+Vil bare med dele at dette er den mest ferdige rapporten, det er kun to ting som gjenstår på rapporten og det er å skrive inn riktig kandidat nummer og riktig GithHub lenke.
+
 ## 1. Viktigst: gå selv nøye gjennom Metode, Resultater og Diskusjon
 
 Metode, resultater og diskusjon har blitt endret mye den siste tiden. Teksten er skrevet om, flyttet og strammet inn, og noen begrunnelser er lagt til fra koden og notatene. **Dette er deres del av rapporten, og det er dere som vet hva som faktisk ble gjort.**
