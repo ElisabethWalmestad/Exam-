@@ -1,4 +1,4 @@
-# AUT-2802 Machine Vision – Exam project
+# AUT-2802 Machine Vision – Exam 
 
 Classification of the Oxford-IIIT Pet dataset with AlexNet, ResNet-18 and EfficientNet-B0.
 
